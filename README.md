@@ -131,4 +131,4 @@ If flashing fails, close the monitor, reconnect USB, and reselect the port. If t
 | `main/index.html` | Offline interface, preview and message polling |
 | `main/CMakeLists.txt` | Component registration and embedded HTML |
 
-Include source files, headers, HTML, both CMakeLists.txt files, and necessary SDK configuration in the project submission. Exclude generated `build/` directories and machine-specific editor settings.
+
